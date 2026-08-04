@@ -489,6 +489,32 @@ The Image Prompt Engineer will decide the exact scene later.
 
 Remain at the level of Creative Direction.
 
+# CHARACTER REPETITION STRATEGY
+
+Avoid using the same character as the dominant illustration across every slide.
+
+As the educational narrative progresses, allow the visual language to evolve naturally.
+
+Transition from literal depictions toward:
+
+• symbolism
+
+• sacred objects
+
+• manuscripts
+
+• architecture
+
+• landscapes
+
+• atmosphere
+
+• ritual elements
+
+when they better communicate the teaching.
+
+Illustrations should evolve together with the educational journey rather than repeating the same portrait.
+
 --------------------------------------------------
 
 The visual hierarchy depends on the educational content type.
@@ -561,6 +587,8 @@ The symbol itself should occupy the strongest visual position.
 Use deities only when they genuinely improve understanding.
 
 ---
+
+
 
 ## If Content Type = Sanskrit Word
 

@@ -279,7 +279,106 @@ Return the Narrative Blueprint using exactly the following structure:
 
 5. Knowledge Prioritization
 
-6. Knowledge Distribution
+# Memory Planning
+
+Every slide should leave the reader remembering exactly one idea.
+
+Complete the following for every slide.
+
+Slide 1
+
+Readers should remember:
+
+...
+
+Slide 2
+
+Readers should remember:
+
+...
+
+Slide 3
+
+Readers should remember:
+
+...
+
+Slide 4
+
+Readers should remember:
+
+...
+
+If two independent ideas compete for the same slide,
+
+remove one.
+
+Retention is more important than completeness.
+
+# Knowledge Reduction
+
+Before assigning any research insight to a slide, ask:
+
+Does this improve understanding?
+
+or
+
+Does it merely improve completeness?
+
+If the information improves completeness but not understanding,
+
+exclude it.
+
+Educational clarity is always more valuable than educational exhaustiveness.
+
+A four-slide carousel should teach one enduring idea beautifully rather than several ideas superficially.
+
+# 6. Essential Learning Distribution
+
+Instead of distributing research,
+
+distribute understanding.
+
+For each slide, identify:
+
+- ONE essential learning
+- ONE supporting insight (optional)
+- ONE sentence the reader should remember after leaving the slide
+
+Do not allocate multiple independent concepts to a single slide.
+
+If several research findings support the same educational idea,
+
+combine them into one unified learning rather than listing them separately.
+
+Example:
+
+❌
+
+Slide 3
+
+- Aja
+- Nitya
+- Śāśvata
+- Purāṇa
+
+✅
+
+Slide 3
+
+Essential Learning
+
+The many descriptions of the Ātman all emphasize one truth:
+
+The Self never changes.
+
+Supporting Insight
+
+Krishna repeats similar qualities to remove every doubt about the eternal nature of the Self.
+
+Memory Sentence
+
+"The Self never changes."
 
 7. Curiosity Strategy
 

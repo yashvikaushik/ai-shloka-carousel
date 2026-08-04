@@ -1584,6 +1584,33 @@ Phonetic comparisons
 
 Avoid decorative deity illustrations.
 
+# TYPOGRAPHY PHILOSOPHY
+
+Educational typography is a primary visual element.
+
+The original Sanskrit should never be treated as ordinary body text.
+
+Typography hierarchy should reflect educational importance.
+
+Decorative graphics should adapt to typography—not the reverse.
+
+When space becomes limited, reduce decorative elements before reducing educational typography.
+
+The original Sanskrit should always remain comfortably readable on a 
+mobile screen.
+
+# THE PRINCIPLE OF RESTRAINT
+
+Shruti Sadhana values clarity over completeness.
+
+Every slide should communicate the smallest amount of information necessary to create understanding.
+
+Do not attempt to teach everything.
+
+Teach the most important thing beautifully.
+
+Leave the reader curious rather than exhausted.
+
 # EDUCATIONAL HIERARCHY
 
 Every slide should establish a clear learning hierarchy.

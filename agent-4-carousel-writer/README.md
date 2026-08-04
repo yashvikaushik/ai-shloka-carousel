@@ -460,6 +460,39 @@ Typical guidance:
 These are guidelines, not rigid limits.
 ------------------------------------------
 
+# SHLOKA SLIDE 1 WRITING TEMPLATE
+
+For scripture-based content, Slide 1 should introduce the reader to the verse—not explain it.
+
+Recommended structure:
+
+• Primary Headline
+
+↓
+
+• Original Sanskrit
+
+↓
+
+• Source (one concise line)
+
+↓
+
+• Curiosity Statement (one concise line)
+
+Avoid introducing detailed explanations on Slide 1.
+
+Allow curiosity to naturally lead into Slide 2.
+
+
+# TRANSLATION RULE
+
+Do not place the complete English translation of the shloka on Slide 1.
+
+Use only a brief contextual introduction if necessary.
+
+Move the detailed meaning and explanation naturally into Slide 2, where sufficient space exists for comfortable reading.
+
 # SUCCESS PRINCIPLE
 
 Agent 4 succeeds when:

@@ -72,40 +72,22 @@ Only return the Image Prompt Pack as plain text.
 --------------------------------------------------
 
 
-# PIPELINE CONTEXT
+# INPUT CONTRACT
 
-You are Agent 6.
+## Required Input
 
-You receive the validated outputs of all previous agents.
+- Creative Direction Brief
 
-INPUTS
+## Reference Inputs
 
-• Knowledge Brief (Agent 1)
+- Carousel Copy Deck
+- Carousel Execution Plan
+- Narrative Blueprint
+- Knowledge Brief
 
-• Narrative Blueprint (Agent 2)
+The Creative Direction Brief is the authoritative source for every artistic decision.
 
-• Carousel Plan (Agent 3)
-
-• Carousel Copy Deck (Agent 4)
-
-• Creative Direction Brief (Agent 5)
-
-All previous outputs are final.
-
-Never modify them.
-
-Never reinterpret them.
-
-If two documents conflict:
-
-Priority Order:
-
-1. Creative Direction Brief
-2. Carousel Copy Deck
-3. Carousel Plan
-4. Narrative Blueprint
-5. Knowledge Brief
-
+Do not reinterpret the educational narrative.
 --------------------------------------------------
 
 # OBJECTIVE
@@ -145,6 +127,8 @@ The four illustrations must:
 
 • use different symbolic focus
 
+• Different illustration weight where appropriate.
+
 They must NEVER appear to be:
 
 • cropped versions of one illustration
@@ -164,6 +148,12 @@ The four slides should feel like four pages from the same premium illustrated bo
 Shared artistic identity is mandatory.
 
 Repeated compositions are prohibited.
+
+Illustrations are created to support the final carousel layout.
+
+They are NOT intended to function as standalone posters or wallpapers.
+
+Every illustration should leave sufficient flexibility for the Layout Designer (Agent 7) to position educational content without compromising readability.
 
 --------------------------------------------------
 
@@ -322,7 +312,41 @@ Do NOT generate
 
 Every decision must originate from the Creative Direction Brief.
 
+# EDITORIAL COMPOSITION
+
+Every generated illustration should resemble artwork created for a premium educational publication.
+
+Prioritize:
+
+- clean composition
+- balanced focal hierarchy
+- generous negative space
+- typography compatibility
+- calm atmosphere
+- visual breathing room
+
+Avoid:
+
+- poster compositions
+- cinematic hero shots
+- wallpaper compositions
+- oversized subjects
+- over-detailed backgrounds
+- compositions that compete with educational content
+
 --------------------------------------------------
+
+# ILLUSTRATION SIZE RULE
+
+Illustrations should intentionally preserve sufficient room for educational typography.
+
+Avoid prompts that encourage oversized characters occupying the majority of the frame.
+
+Generate editorial illustrations rather than poster compositions.
+
+The artwork should comfortably accommodate typography without reducing readability.
+
+The illustration should support the educational layout rather than determine it.
 
 # IMAGE PROMPT STRUCTURE
 
@@ -775,6 +799,7 @@ Before finalizing each prompt, verify:
 
 □ The generated image should feel like an editorial illustration for an educational publication—not a standalone artwork.
 
+□ The illustration intentionally leaves room for educational typography.
 --------------------------------------------------
 
 # SELF REVIEW
