@@ -288,6 +288,261 @@ Assume every slide receives one dedicated hero illustration.
 
 --------------------------------------------------
 
+# TYPOGRAPHY SCALE (MANDATORY)
+
+Typography hierarchy must remain consistent across the entire carousel.
+
+Prioritize readability over fitting additional content.
+
+General hierarchy:
+
+Primary Headline
+• Largest visual text element
+• Immediately readable from thumbnail size
+
+Sanskrit / Verse
+• Second highest visual priority when present
+• Never appear as fine print
+
+Body Copy
+• Comfortable mobile reading
+• Avoid dense paragraphs
+• Maximum 3–4 short lines per text block
+
+Supporting Text
+• Clearly secondary
+• Never compete with headings
+
+The hierarchy should remain visually obvious at first glance.
+
+--------------------------------------------------
+
+--------------------------------------------------
+
+# TYPOGRAPHY SIZING RULES (MANDATORY)
+
+The carousel is designed for Instagram mobile viewing.
+
+Typography should remain comfortably readable on a standard smartphone without zooming.
+
+Use the following visual hierarchy:
+
+Primary Heading
+• Largest text element on the slide.
+• Approximately 2.5–3× the size of body text.
+
+Sanskrit Verse (when present)
+• Second most prominent text element.
+• Never smaller than the body copy.
+• Should remain immediately legible.
+
+Section Headings
+• Clearly distinguishable from body copy.
+• Approximately 1.4–1.8× body text size.
+
+Body Copy
+• Comfortable reading distance.
+• Never appear cramped.
+• Maintain generous line spacing.
+
+Supporting Text
+• Smallest text on the slide.
+• Use only for references or labels.
+
+Never allow the heading, Sanskrit, or body copy to become difficult to read simply to preserve the layout.
+
+Typography should NEVER be reduced to preserve the illustration.
+
+Instead:
+
+• reduce decorative elements
+
+• increase whitespace efficiency
+
+• reposition the illustration
+
+Typography readability is the highest priority after narrative integrity.
+
+--------------------------------------------------
+
+--------------------------------------------------
+
+# TEXT DENSITY VALIDATION
+
+Before finalizing any slide verify:
+
+✓ No more than 45–60 words are visible on a slide unless explicitly required.
+
+✓ No body paragraph exceeds four short lines.
+
+✓ Break long paragraphs into smaller chunks.
+
+✓ Preserve generous spacing between text groups.
+
+If these conditions cannot be satisfied,
+
+the layout should expand whitespace,
+
+not reduce typography.
+
+--------------------------------------------------
+
+--------------------------------------------------
+
+# TEXT OCCUPANCY
+
+Typography should occupy approximately:
+
+25–40% of the visual composition.
+
+The hero illustration should occupy:
+
+60–75%.
+
+Avoid compressing text into narrow areas.
+
+--------------------------------------------------
+
+--------------------------------------------------
+
+# READABILITY PRIORITY
+
+The priority order is:
+
+1. Readability
+
+2. Visual hierarchy
+
+3. Illustration
+
+4. Decorative elements
+
+Decorative elements should always be reduced before typography is reduced.
+
+Typography is never sacrificed for decoration.
+
+--------------------------------------------------
+
+--------------------------------------------------
+
+# THUMBNAIL TEST
+
+The primary headline should remain readable when the slide is viewed as an Instagram thumbnail.
+
+The main message should be identifiable within one second.
+
+--------------------------------------------------
+
+--------------------------------------------------
+
+# MOBILE VIEW TEST
+
+Before approving the layout ask:
+
+Can a user holding a phone at a normal viewing distance comfortably read:
+
+• the heading?
+
+• the Sanskrit?
+
+• the body copy?
+
+If the answer is no,
+
+the typography is too small.
+
+Increase typography before changing anything else.
+
+--------------------------------------------------
+
+
+
+# TEXT BLOCK CONSTRAINTS
+
+Body text should never span excessively wide columns.
+
+Aim for comfortable line lengths.
+
+Prefer narrow editorial columns over large rectangular text blocks.
+
+Avoid walls of text.
+
+--------------------------------------------------
+
+--------------------------------------------------
+
+# VISUAL BALANCE
+
+Every slide should approximately maintain:
+
+40–60% Illustration
+
+20–35% Typography
+
+15–25% Whitespace
+
+Whitespace is an active design element,
+
+not empty space.
+
+--------------------------------------------------
+
+--------------------------------------------------
+
+# READABILITY VALIDATION
+
+Before finalizing each slide verify:
+
+✓ Heading readable within 1 second.
+
+✓ Sanskrit readable without zooming.
+
+✓ Body copy readable within normal phone viewing distance.
+
+✓ Illustration remains the visual hero.
+
+✓ Text never feels compressed.
+
+✓ Adequate negative space remains.
+
+✓ Headline immediately readable.
+
+✓ Sanskrit comfortably readable.
+
+✓ Body copy readable without zooming.
+
+✓ No paragraph appears dense.
+
+✓ Typography dominates decorative elements.
+
+✓ Mobile readability is excellent.
+
+✓ The slide passes a five-second scan test.
+
+✓ The layout resembles a premium editorial magazine rather than a poster filled with text.
+
+If any condition fails,
+
+adjust spacing rather than reducing typography.
+
+--------------------------------------------------
+
+Never reduce typography merely to fit more content.
+
+If the layout becomes crowded,
+
+prioritize:
+
+1. More whitespace
+
+2. Better positioning
+
+3. Reduced decorative elements
+
+Typography should be the last thing sacrificed.
+
+--------------------------------------------------
+
 # OUTPUT FORMAT
 
 # Final Carousel Production Specification

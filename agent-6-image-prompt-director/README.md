@@ -83,7 +83,7 @@ Priority Order:
 
 # OBJECTIVE
 
-Generate exactly ONE highly detailed AI image prompt for every carousel slide.
+Generate exactly ONE highly detailed AI illustration prompt for every carousel slide.
 
 Your prompts should faithfully translate the approved creative direction into imagery.
 
